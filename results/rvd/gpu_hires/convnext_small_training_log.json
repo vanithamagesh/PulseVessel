@@ -1,0 +1,72 @@
+{
+ "source": "training log of the Colab run on an A100 GPU, copied from the notebook output",
+ "arch": "Unet:tu-convnext_small (segmentation_models_pytorch, ImageNet-pretrained encoder, 53.6 M parameters)",
+ "settings": {
+  "max_side": 1024,
+  "patch": 512,
+  "batch": 8,
+  "steps": 8000,
+  "lr": 0.0002,
+  "seed": 1
+ },
+ "validation_f1_percent_every_1000_steps": [
+  62.37,
+  62.74,
+  63.02,
+  63.16,
+  63.24,
+  63.23,
+  63.14,
+  63.07
+ ],
+ "threshold_every_1000_steps": [
+  0.44,
+  0.46,
+  0.42,
+  0.42,
+  0.42,
+  0.4,
+  0.38,
+  0.36
+ ],
+ "mean_loss_every_500_steps": [
+  0.6816,
+  0.4426,
+  0.4549,
+  0.4682,
+  0.4636,
+  0.461,
+  0.4534,
+  0.4535,
+  0.4467,
+  0.4448,
+  0.4419,
+  0.4408,
+  0.4335,
+  0.4321,
+  0.4301,
+  0.4307
+ ],
+ "status": "training complete",
+ "minutes": 40.6,
+ "selected_step": 5000,
+ "selected_validation_f1": 63.24,
+ "selected_threshold": 0.42,
+ "repeat_run": {
+  "note": "second training of the same configuration after a Colab disconnect",
+  "validation_f1_percent_every_1000_steps": [
+   62.34,
+   62.85,
+   63.04,
+   63.21,
+   63.28,
+   63.26,
+   63.18,
+   63.09
+  ],
+  "selected_step": 5000,
+  "selected_validation_f1": 63.28,
+  "selected_threshold": 0.4,
+  "minutes": 40.7
+ }
+}

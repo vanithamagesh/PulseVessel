@@ -1,0 +1,9 @@
+torch>=2.1
+numpy
+scipy
+scikit-image
+scikit-learn
+opencv-python-headless
+Pillow
+matplotlib
+pytest
