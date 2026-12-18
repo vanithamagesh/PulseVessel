@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "491efa33601e9450994624a449af5adcb7afb8bb487db133017dbe4789d55606",
+  "step": 500,
+  "tile": 640,
+  "views": 4,
+  "training": false,
+  "split": "testing",
+  "cutoffs": "fixed on validation"
+}

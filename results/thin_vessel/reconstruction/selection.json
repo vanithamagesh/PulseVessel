@@ -1,0 +1,21 @@
+{
+  "rule": "At each of NRA's four validation false-positive budgets, a candidate's cutoff is the lowest one whose false positives do not exceed those of NRA on the keyframe. A candidate qualifies if, at all four budgets, its thin-centreline recall gain is at least +1.0 point, its main-vessel (wide512) recall change is at least -1.0 and its Dice change is at least -0.5. Among qualifiers the one with the largest mean thin-plus-main gain is chosen. Otherwise NRA on the keyframe is kept.",
+  "chosen": "Recon",
+  "description": "NRA on the multiframe reconstruction",
+  "mean_gain": 0.9839681244047451,
+  "cutoffs": {
+    "Recon": [
+      0.591,
+      0.517,
+      0.396,
+      0.275
+    ],
+    "Original": [
+      0.561,
+      0.49,
+      0.375,
+      0.26
+    ]
+  },
+  "nra_matches_v1_1": true
+}

@@ -1,0 +1,14 @@
+{
+  "v8_sha256": "491efa33601e9450994624a449af5adcb7afb8bb487db133017dbe4789d55606",
+  "hires": [
+    "/content/drive/MyDrive/pulsevessel_runs/hires_seed1/model.pt",
+    "/content/drive/MyDrive/pulsevessel_runs/hires_seed2/model.pt",
+    "/content/drive/MyDrive/pulsevessel_runs/hires_seed3/model.pt"
+  ],
+  "convnext": "/content/drive/MyDrive/pulsevessel_runs/big_seed1/model.pt",
+  "side": 1024,
+  "tile": 640,
+  "views": 4,
+  "training": false,
+  "selection": "validation only"
+}

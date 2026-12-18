@@ -1,0 +1,10 @@
+{
+  "v8_sha256": "491efa33601e9450994624a449af5adcb7afb8bb487db133017dbe4789d55606",
+  "tile": 640,
+  "views": 4,
+  "training": false,
+  "workers": 4,
+  "selection": "validation",
+  "chosen": "Recon",
+  "test": "scored once"
+}
