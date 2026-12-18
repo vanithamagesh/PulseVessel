@@ -1,0 +1,94 @@
+{
+  "recipe": {
+    "model": "FR-UNet feature_scale 2 dropout 0.2 fuse out_ave",
+    "input": "grey, per-image min-max",
+    "patch": 48,
+    "sampling": "uniform random positions",
+    "batch": 512,
+    "epochs": 40,
+    "epoch_iters": 305,
+    "optimiser": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "schedule": "cosine, T_max 40, stepped per epoch",
+    "loss": "BCE with logits",
+    "augmentation": "hflip, vflip, rotation in {-180,-90,90,0}",
+    "amp": true,
+    "seed": 42
+  },
+  "weights": "/content/drive/MyDrive/PulseVessel_FRUNet/run_v1/frunet_final.pt",
+  "weights_sha256": "930929af9331d345530deeab55d685ced8298cb9c2c7e0415225a7f2e89bbb04",
+  "selection": {
+    "plain": {
+      "paper threshold 0.5": 0.5,
+      "best validation Dice": 0.561,
+      "NRA budget 0.561": 0.513,
+      "NRA budget 0.490": 0.487,
+      "NRA budget 0.375": 0.445,
+      "NRA budget 0.260": 0.407,
+      "own thin-50": 0.258
+    },
+    "dual": {
+      "paper 0.5 / 0.3": {
+        "low": 0.3,
+        "high": 0.5
+      },
+      "best validation Dice": {
+        "low": 0.45,
+        "high": 0.9
+      },
+      "NRA budget 0.561": {
+        "low": 0.5,
+        "high": 0.65
+      },
+      "NRA budget 0.490": {
+        "low": 0.45,
+        "high": 0.7
+      },
+      "NRA budget 0.375": {
+        "low": 0.45,
+        "high": 0.5
+      },
+      "NRA budget 0.260": {
+        "low": 0.4,
+        "high": 0.5
+      }
+    },
+    "weights_sha256": "930929af9331d345530deeab55d685ced8298cb9c2c7e0415225a7f2e89bbb04"
+  },
+  "inference": {
+    "whole": 300,
+    "tiled": 0
+  },
+  "dti": "converged 8-connected hysteresis",
+  "nra_points": [
+    0.561,
+    0.49,
+    0.375,
+    0.26
+  ],
+  "nra_validation": {
+    "0.561": {
+      "TP": 5540619,
+      "FP": 4232684,
+      "hits": 73072
+    },
+    "0.49": {
+      "TP": 5752496,
+      "FP": 4870031,
+      "hits": 82289
+    },
+    "0.375": {
+      "TP": 6077622,
+      "FP": 6104997,
+      "hits": 96930
+    },
+    "0.26": {
+      "TP": 6370368,
+      "FP": 7522391,
+      "hits": 109592
+    }
+  },
+  "bootstrap": 10000,
+  "minutes_this_session": 34.0972068835
+}

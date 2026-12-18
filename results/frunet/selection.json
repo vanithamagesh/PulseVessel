@@ -1,0 +1,38 @@
+{
+  "plain": {
+    "paper threshold 0.5": 0.5,
+    "best validation Dice": 0.561,
+    "NRA budget 0.561": 0.513,
+    "NRA budget 0.490": 0.487,
+    "NRA budget 0.375": 0.445,
+    "NRA budget 0.260": 0.407,
+    "own thin-50": 0.258
+  },
+  "dual": {
+    "paper 0.5 / 0.3": {
+      "low": 0.3,
+      "high": 0.5
+    },
+    "best validation Dice": {
+      "low": 0.45,
+      "high": 0.9
+    },
+    "NRA budget 0.561": {
+      "low": 0.5,
+      "high": 0.65
+    },
+    "NRA budget 0.490": {
+      "low": 0.45,
+      "high": 0.7
+    },
+    "NRA budget 0.375": {
+      "low": 0.45,
+      "high": 0.5
+    },
+    "NRA budget 0.260": {
+      "low": 0.4,
+      "high": 0.5
+    }
+  },
+  "weights_sha256": "930929af9331d345530deeab55d685ced8298cb9c2c7e0415225a7f2e89bbb04"
+}
